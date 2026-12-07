@@ -1,5 +1,7 @@
 # An-Artisan-Art
 
+<img src="data/images/靴磨きの少年.jpg" width="200">
+
 **Prayer**
 
 “My Lord, LEAD ME to the highest through making a simple application !!”
