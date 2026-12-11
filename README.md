@@ -50,6 +50,23 @@
   ・プロジェクト「An Artisan Art」の背景、哲学、機能など
 2. Designing Work Data\
   ・文学作品をどのような項目で管理し、JSONにどう記録、保存するか
+
+| 項目 | 内容 |
+|---|---|
+| id | 作品を識別する番号 |
+| title | 作品名 |
+| genre | 詩・俳句・短歌の区分 |
+| body | 作品そのもの |
+| poetic-note | 詩心・制作の背景 |
+| keywords | キーワード |
+| published-at | 投降日 |
+| source | X・Noteなどの出典 |
+
+- ①JSONの基本構造を理解する
+- ②作品の情報を一つ記録してみる
+- ③Pythonで読み込んでみる
+- ④JavaScriptで表示するための仕組みを考える
+
 3. Screen Layout\
   ・入口⇒展示室⇒各作品のエトセトラなどを形にする
 4. Display & Control by JavaScript\
