@@ -42,8 +42,23 @@
 | PowerShell | ファイル操作やコマンドの実行 |
 | Python | サーバー側の処理 |
 | JSON | データの保存 |
-| SQLite | データベース（これについては、いづれ追々...） |
+| SQLite | データベース（これについては、いづれ追々& 
 
-## 
+## Development Roadmap
+
+1. README Basic Concept\
+  ・プロジェクト「An Artisan Art」の背景、哲学、機能など
+2. Designing Work Data\
+  ・文学作品をどのような項目で管理し、JSONにどう記録、保存するか
+3. Screen Layout\
+  ・入口⇒展示室⇒各作品のエトセトラなどを形にする
+4. Display & Control by JavaScript\
+  ・JSONの作品データを読み込み、画面に表示する
+5. Server-Side Processing with Python\
+  ・作品の登録、編集、削除の操作を実装する
+6. Migration to SQLite & Extensions\
+  ・データベース化し、管理機能を整える
+ 
+
 
 
