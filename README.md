@@ -76,6 +76,19 @@
 6. Migration to SQLite & Extensions\
   ・データベース化し、管理機能を整える
  
+## Working with Git in PowerShell
 
+### 作業開始時(cdで該当のフォルダに移動してから)
+
+git pull\
+git status
+
+### 作業終了時(cdで該当のフォルダに移動してから)
+
+git status\
+git add .（現在のフォルダ以下の変更をまとめてステージング）\
+（git add works.json ⇒ works.jsonだけをステージング）\
+git commit -m "〇〇(コミットメッセージ)"\
+git push\
 
 
