@@ -1,1 +1,15 @@
+#worksContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
 
+#worksContainer article {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#worksContainer article p:last-child {
+    white-space: pre-line;
+}
