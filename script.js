@@ -17,13 +17,46 @@ fetch("data/works.json")
 
             const body = document.createElement("p");
             body.textContent = work.body.slice(0,2).join("\n");
+
+            const readButton = document.createElement("button");
             
+            readButton.textContent = "全文を読む";
+            readButton.addEventListener("click", function() {
+                showWorkDetail(work);
+            });
+
             card.appendChild(title);
             card.appendChild(genre);
             card.appendChild(date);
             card.appendChild(body);
+            card.appendChild(readButton);
 
             container.appendChild(card);
         });
 
     });
+
+const gallery=document.getElementById("gallery");
+const detail=document.getElementById("workDetail");
+
+const detailTitle=document.getElementById("detailTitle");
+const detailInfo=document.getElementById("detailInfo");
+const detailBody=document.getElementById("detailBody");
+
+const backButton=document.getElementById("backButton");
+
+function showWorkDetail(work) {
+    gallery.hidden=true;
+    detail.hidden=false;
+
+    detailTitle.textContent=work.title;
+
+    detailInfo.textContent=
+        work.genre+" | "+work.published_at;
+    detailBody.textContent=work.body.join("\n");
+}
+
+backButton.addEventListener("click",function(){
+    gallery.hidden=false;
+    detail.hidden=true;
+});

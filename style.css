@@ -13,3 +13,8 @@
 #worksContainer article p:last-child {
     white-space: pre-line;
 }
+
+#detailBody {
+    white-space: pre-line;
+    line-height: 2;
+}
