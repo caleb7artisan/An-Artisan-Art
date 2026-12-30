@@ -45,6 +45,14 @@ const detailBody=document.getElementById("detailBody");
 
 const backButton=document.getElementById("backButton");
 
+//検索機能
+const searchButton=document.getElementById("searchButton");
+const searchInput=document.getElementById("searchInput");
+
+searchButton.addEventListener("click",function(){
+    console.log(searchInput.value);
+});
+
 function showWorkDetail(work) {
     gallery.hidden=true;
     detail.hidden=false;
